@@ -70,6 +70,23 @@
 
 </details>
 
+### 💻 CFGS Desarrollo de Aplicaciones Web · 2022–2023
+
+<details>
+<summary>Proyectos del grado superior (en <a href="https://github.com/PauMadu/ProyectosPau">ProyectosPau</a>)</summary>
+<br/>
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [**InstruChoice** · proyecto final](https://github.com/PauMadu/ProyectosPau/tree/main/PFG) | Web para elegir instrumento musical: catálogo con características, favoritos, quiz que te recomienda uno, registro e inicio de sesión y formulario de contacto. | `Angular` `Firebase` `Bootstrap` |
+| [API + web con Node.js](https://github.com/PauMadu/ProyectosPau/tree/main/ProyectoNodeJs) | Servidor de API con rutas propias y servidor de páginas, conectados a Firebase. | `Node.js` `Express` `Firebase` |
+| [Tienda de bicis](https://github.com/PauMadu/ProyectosPau/tree/main/ProyectoTiendabicisCSS) | Tienda online responsive con menú hamburguesa, compra y formulario de ayuda. También en [versión Bootstrap](https://github.com/PauMadu/ProyectosPau/tree/main/ProyectoTiendaBicisBootstrap). | `HTML` `CSS` `Bootstrap` |
+| [Torre de Héroes](https://github.com/PauMadu/ProyectosPau/tree/main/ProyectoTorreHeroesAngular) | Primera app con Angular: componentes, servicios y rutas. | `Angular` `TypeScript` |
+| [Login y listados en PHP](https://github.com/PauMadu/ProyectosPau/tree/main/proyectoPHP) | Inicio de sesión con sesiones, listado y ficha de detalle. | `PHP` |
+| [Portfolio de Despliegue](https://github.com/PauMadu/Portfolio-Pau/blob/main/PortfolioDAW.md) | Diario de la asignatura con memorias de [Apache y Tomcat](https://github.com/PauMadu/Tema-3), [SSH](https://github.com/PauMadu/Tema-4), LAMP, Docker y Joomla. | `Linux` `Apache` `Docker` |
+
+</details>
+
 <br/>
 
 <picture>
