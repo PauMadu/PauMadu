@@ -102,5 +102,16 @@ Prácticas de las asignaturas (repos privados en mi cuenta de la universidad, [@
 </p>
 
 <p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PauMadu&bg_color=0b1b3a&color=e2e8f0&line=06b6d4&point=60a5fa&area=true&area_color=1d4ed8&hide_border=true&custom_title=Actividad%20de%20los%20%C3%BAltimos%20d%C3%ADas" alt="Gráfica de actividad" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PauMadu/PauMadu/output/github-snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/PauMadu/PauMadu/output/github-snake.svg" alt="Serpiente comiéndose el gráfico de contribuciones" />
+  </picture>
+</p>
+
+<p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:06b6d4,45:1d4ed8,100:0b1b3a" alt="" />
 </p>
